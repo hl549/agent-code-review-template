@@ -1,8 +1,58 @@
-# Agent review for coding sessions
+# Agent review templates for coding and research
 
-Status: reusable template, not installed or activated. Prepared 24 October 2026.
+Status: reusable templates, not installed or activated. Coding template prepared 24 October 2026; academic companions added 8 December 2026.
 
-This setup turns the supplied diagram's three ideas into an operating procedure: check implementation, check context, and leave consequential decisions with the person responsible. The diagram's company anecdotes and numerical claims are not treated as verified evidence.
+Skills are reusable instructions. The main agent follows them and creates independent reviewer subagents when needed. This repository contains three templates:
+
+| Skill | Purpose | Use with |
+| --- | --- | --- |
+| [research-workflow](skill/research-workflow/SKILL.md) | Coordinate research, reading, synthesis and writing with reviewed stage outputs | academic-review and any relevant research/writing skills actually available |
+| [academic-review](skill/academic-review/SKILL.md) | Check source support, interpretation, methods and scholarly deliverables | Standalone or a research-workflow checkpoint |
+| [agent-code-review](skill/agent-code-review/SKILL.md) | Check implementation, requirements and project context | Coding tasks, including research analysis code |
+
+No skill is installed by downloading or cloning this repository. The `skill/` directory is a package folder, not an active skill discovery location. Both default-instruction snippets remain `.txt` files. No active `AGENTS.md`, agent configuration, hook or automation is created by this package.
+
+## Academic research and writing
+
+Choose the stages that fit the task; review each completed stage or substantial section, then the integrated deliverable when required.
+
+| Stage | Output | Review focus |
+| --- | --- | --- |
+| Search | Source list and search/screening record | Question coverage, source identity and search limits |
+| Extraction | Evidence table with inspected source passages | Accurate findings, methods, units and limitations |
+| Synthesis | Claim-evidence map and outline | Comparability, contrary evidence and justified inference |
+| Draft | Section or report | Citation support, reasoning and calibrated claims |
+| Final | Complete deliverable | Current evidence, references, figures, numbers and formatting |
+
+The coordinator chooses from the skills actually available; this package does not include a literature database, paper-access subscription or a dedicated writing/export tool. It can work directly with supplied sources. Review usually uses fresh evidence and argument/method reviewers; a small task can use one combined reviewer. Reviewers inspect frozen artifacts and return findings; the author makes repairs.
+
+One ledger covers both academic skills. The default is an initial review plus at most two repair/review passes per declared checkpoint, with a total cap of three times the declared checkpoint count. Renaming, reopening or nesting calls cannot reset it. A source/claim change invalidates affected downstream reviews. PASS applies only to the stated checkpoint and artifact version; material defects return CHANGES_REQUIRED, while missing critical evidence or independent coverage returns INCOMPLETE.
+
+Sources retain identity, access level and passage locators. An abstract-only or inaccessible source is never silently treated as inspected full text. Research conclusions remain distinct from software correctness and from publication approval.
+
+Useful resources:
+
+- [Stage guide](skill/research-workflow/references/stages.md)
+- [Workflow and budget record](skill/research-workflow/assets/workflow-record.md)
+- [Source and claim evidence table](skill/research-workflow/assets/evidence-table.md)
+- [Academic reviewer prompts](skill/academic-review/references/reviewer-prompts.md)
+- [Academic review record](skill/academic-review/assets/review-record.md)
+- [Future academic session-default snippet](ACADEMIC-AGENTS-snippet.txt)
+- [Academic validation and limits](validation/academic-validation-report.md)
+
+To use the templates in a future session without installing them, download the repository and provide its local path:
+
+> Use the research-workflow skill at [absolute package path]/skill/research-workflow/SKILL.md and its sibling academic-review skill for this research task. Use the relevant available reading and writing skills, keep source evidence traceable, and independently review the agreed stage outputs before treating them as accepted. Follow the bounded shared review budget and disclose incomplete checks. Do not install skills or change persistent settings.
+
+To review an existing report only:
+
+> Use the academic-review skill at [absolute package path]/skill/academic-review/SKILL.md to review this report against my question and supplied sources. Return evidence and method/argument findings tied to the exact candidate. Do not install or activate persistent defaults.
+
+For a future installation, copy/install each entire selected skill folder, including its references, assets and metadata. Research-workflow uses academic-review, so keep both available. Only if persistent defaults are later requested, merge the academic snippet into the appropriate instructions while preserving existing guidance. Installation and cross-agent compatibility must be verified in the target environment. The synthetic validation examples below do not establish those capabilities.
+
+## Coding workflow
+
+The original coding setup turns the supplied diagram's three ideas into an operating procedure: check implementation, check context, and leave consequential decisions with the person responsible. The diagram's company anecdotes and numerical claims are not treated as verified evidence.
 
 ## The team
 

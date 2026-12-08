@@ -1,0 +1,24 @@
+## Reviewed academic research and writing
+
+For requested staged academic research or substantial report-writing work, use
+research-workflow with academic-review at the agreed artifact checkpoints.
+Use the research, reading, writing and formatting skills actually available and
+relevant to the task. Establish the research question, criteria and dependencies;
+preserve source identity, access limits and claim-to-passage evidence.
+
+Review each completed stage or substantial section, then the final integrated
+artifact when required. Use fresh independent evidence and argument/method
+reviewers, scaling to one combined reviewer for small bounded work. Reviewers
+must not edit the candidate or recursively launch either workflow.
+
+Keep a shared versioned ledger: an initial review plus at most two repair/review
+passes per declared checkpoint, and a total cap fixed before the work. Changes
+to sources or claims invalidate affected downstream evidence; reopening or
+renaming a checkpoint does not reset the budget. Report PASS, CHANGES_REQUIRED
+or INCOMPLETE with concrete evidence and remaining limitations.
+
+If essential source access, the required skill or independent delegation is
+unavailable, complete useful work and disclose the incomplete review. Do not
+present unverified claims as established findings. Use agent-code-review for
+analysis code when required; distinguish code correctness from domain validity.
+Review does not itself authorize submission, publication or external messages.

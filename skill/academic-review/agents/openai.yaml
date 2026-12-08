@@ -1,0 +1,6 @@
+interface:
+  display_name: "Academic Review"
+  short_description: "Independent scholarly review with traceable evidence"
+  default_prompt: "Use $academic-review to review this research candidate at the relevant checkpoints, reconcile evidence, and report bounded findings and access limits."
+policy:
+  allow_implicit_invocation: true

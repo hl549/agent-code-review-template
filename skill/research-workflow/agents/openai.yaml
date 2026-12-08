@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Workflow"
+  short_description: "Coordinate research with reviews at each stage"
+  default_prompt: "Use $research-workflow to research my question, draft a report, and review each agreed stage with academic-review."
